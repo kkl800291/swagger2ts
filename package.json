@@ -1,0 +1,26 @@
+{
+  "name": "swagger2ts-generator",
+  "version": "1.0.0",
+  "description": "Generate TypeScript API client code from Swagger/OpenAPI specs - CLI + MCP Server",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "swagger2ts": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start:mcp": "node dist/mcp.js",
+    "start:cli": "node dist/cli.js"
+  },
+  "keywords": ["swagger", "openapi", "typescript", "codegen", "mcp", "api"],
+  "author": "Shikang Li",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
